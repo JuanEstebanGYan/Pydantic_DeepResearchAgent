@@ -1,10 +1,10 @@
-Pydantic AI Deep Research Agent
+# Pydantic AI Deep Research Agent
 
 This project implements a sophisticated Deep Research Agent using Pydantic AI, Gradio, and OpenAI's latest models.
 
 Unlike simple chatbots, this agent functions as an autonomous research team. It orchestrates multiple specialized AI agents to plan, research, and synthesize detailed reports on any stock ticker or general topic.
 
-Key Features
+# Key Features
 
 Multi-Agent Orchestration: Coordination between four specialized agents (Classifier, Planner, Researcher, Writer).
 Real-Time Web Research: Integrated with DuckDuckGo for live search results.
@@ -26,7 +26,7 @@ Deep Dive (Parallel):
 Spins up a research_worker_agent for each angle.
 Agents independently search, scrape, and summarize findings.
 Synthesize: The writer_agent compiles all section findings into a final cohesive report.
-Prerequisites
+# Prerequisites
 
 Python 3.9+
 OpenAI API Key
@@ -39,9 +39,13 @@ cd <project-folder>
 Create a virtual environment:
 
 python -m venv venv
+
 # Windows
+
 venv\Scripts\activate
+
 # Mac/Linux
+
 source venv/bin/activate
 Install dependencies:
 
